@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+:root{
+    --branca: #f8fafc;
+    --cor-fundo: #d8dbdf;
+    --botao1: #1d4ed8;
+    --botao2: #f4610c;
+    --cor1: gray;
+    --cor2: orange;
+}
+
+body{
+    margin: 25px;
+}
+

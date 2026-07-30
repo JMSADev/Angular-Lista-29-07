@@ -1,0 +1,28 @@
+<div id="div-form">
+    <h2>Lista de Produtos</h2>
+
+    <form id="formulario" (ngSubmit)="addItem()">
+        <label for="descricao">Descrição</label>
+        <input type="text" name="descricao" id="descricao" [(ngModel)]="descricao_produto">
+
+
+        <label for="valor_unitario">Valor Unitário</label>
+        <input type="number" name="valor_unitario" id="valor_unitario" [(ngModel)]="valor_unitario">
+
+
+        <div id="div-btns">
+            <button type="submit" id="btnAdd"> Adicionar </button>
+            <button type="button" id="btnLimpar" (click)="limparLista()"> Limpar </button>
+        </div>
+    </form>
+
+    
+    <div id="div-lista">
+        @for(elem of listaItens; track elem.idProduto ){
+            <div class="div-item"> {{elem.idProduto}} - {{elem.descricaoProduto}} - R$ {{elem.valorUnitario?.toFixed(2)?.replace('.',',')}}</div>
+        }@empty {
+            <div class="div-item">Nenhum Item Adicionado!!! </div>
+        }
+
+    </div>
+</div>
